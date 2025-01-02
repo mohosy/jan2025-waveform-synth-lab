@@ -1,0 +1,115 @@
+:root {
+  --bg: #08101d;
+  --panel: #101a2f;
+  --line: #334b76;
+  --text: #eaf2ff;
+  --muted: #9db2d8;
+  --accent: #5af2be;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: "Chakra Petch", "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at 12% 14%, #244173 0, transparent 36%),
+    radial-gradient(circle at 82% 8%, #4b2254 0, transparent 34%),
+    var(--bg);
+}
+
+.studio {
+  width: min(96vw, 1200px);
+  margin: 1rem auto;
+  padding: 1.05rem;
+  border-radius: 16px;
+  border: 1px solid #33466b;
+  background: linear-gradient(180deg, rgba(22, 31, 53, 0.95), rgba(13, 21, 37, 0.95));
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.1rem, 1.9vw, 1.7rem);
+}
+
+p {
+  margin: 0.35rem 0 0.85rem;
+  color: var(--muted);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 0.8rem;
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.88rem;
+  color: #d9e8ff;
+}
+
+input,
+select,
+button {
+  border: 1px solid #45639a;
+  border-radius: 10px;
+  background: #142644;
+  color: var(--text);
+  font: inherit;
+  padding: 0.45rem 0.58rem;
+}
+
+input[type="range"] {
+  padding: 0;
+  accent-color: var(--accent);
+}
+
+button {
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(135deg, #2b8d7a, #19695a);
+  border-color: #60dec0;
+}
+
+button:hover {
+  filter: brightness(1.06);
+}
+
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.key {
+  border: 1px solid #4e6ea9;
+  background: linear-gradient(180deg, #1a3159, #12233f);
+  color: #edf4ff;
+  min-height: 4.2rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+.key.active {
+  background: linear-gradient(180deg, #3ccda1, #1f8769);
+  border-color: #8ef6d6;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #425e92;
+  background: #070d1a;
+}

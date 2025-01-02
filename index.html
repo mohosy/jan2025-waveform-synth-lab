@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waveform Synth Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="studio">
+    <header>
+      <h1>Waveform Synth Lab</h1>
+      <p>Play an in-browser synthesizer and inspect the live waveform output.</p>
+    </header>
+
+    <section class="controls">
+      <button id="audioToggle" type="button">Start Audio Engine</button>
+
+      <label>Waveform
+        <select id="waveform">
+          <option value="sine">Sine</option>
+          <option value="triangle">Triangle</option>
+          <option value="square">Square</option>
+          <option value="sawtooth">Sawtooth</option>
+        </select>
+      </label>
+
+      <label>Filter Cutoff
+        <input id="cutoff" type="range" min="120" max="12000" value="3200" step="10" />
+        <span id="cutoffValue">3200 Hz</span>
+      </label>
+
+      <label>Resonance
+        <input id="resonance" type="range" min="0.1" max="18" value="2.4" step="0.1" />
+        <span id="resonanceValue">2.4</span>
+      </label>
+
+      <label>Attack
+        <input id="attack" type="range" min="0.005" max="0.4" value="0.03" step="0.005" />
+        <span id="attackValue">0.030 s</span>
+      </label>
+
+      <label>Release
+        <input id="release" type="range" min="0.03" max="1.4" value="0.26" step="0.01" />
+        <span id="releaseValue">0.26 s</span>
+      </label>
+
+      <label>Master
+        <input id="master" type="range" min="0.05" max="0.95" value="0.38" step="0.01" />
+        <span id="masterValue">38%</span>
+      </label>
+    </section>
+
+    <section id="keyboard" class="keyboard" aria-label="Synth keyboard"></section>
+    <canvas id="scope" width="1080" height="240" aria-label="Waveform scope"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
