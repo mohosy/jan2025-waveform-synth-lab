@@ -17,3 +17,5 @@ Demonstrates:
 - Interactive parameter modulation
 - Stateful UI/audio synchronization
 - Web performance and visualization fundamentals
+
+Review burst seed PR (2026-02-27).
